@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>老師研究室查詢</title>
+    <style>
+        body { font-family: "Microsoft JhengHei", sans-serif; margin: 40px; }
+        .box { border: 1px solid #ccc; padding: 20px; border-radius: 10px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>老師研究室查詢系統</h1>
+        <form action="/search" method="post">
+            <p>請輸入您要查詢的老師名字：</p>
+            <input type="text" name="teacher_name" placeholder="例如：陳武林" required>
+            <button type="submit">開始查詢</button>
+        </form>
+        <hr>
+        <a href="/">回到網站首頁</a>
+    </div>
+</body>
+</html>

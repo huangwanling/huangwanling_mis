@@ -1,0 +1,6 @@
+flask
+firebase_admin
+bs4
+requests
+beautifulsoup4
+google-genai
